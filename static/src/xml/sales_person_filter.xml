@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="crm_sales_person_filter.CrmListView.Buttons">
+        <div class="o_list_buttons_custom "
+          t-att-style="
+                    'position: absolute;
+                     background-color: #DCDCDC;
+                     left: 310px;
+                     border-radius: 6px;
+                     margin-top: 0px;
+                     z-index: 9999;
+                     '
+        ">
+            <select class="o_input form-select" t-on-change="_onDemoDropdownChange" style="width: 150px; height: 32px ">
+                <option value="">Select Salesperson</option>
+                <t t-foreach="state.users" t-as="u" t-key="u.id">
+                    <option t-att-value="u.id" t-esc="u.name"/>
+                </t>
+            </select>
+        </div>
+        </t>
+</templates>
